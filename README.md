@@ -8,6 +8,8 @@ Play the original campaign with VR controls for shooting, interaction, squad ord
 
 You need your own copy of the original PC game. Local tests covered the original Steam edition (App 8080), GOG and a compatible legacy PC build. Steam startup supports compatible Microsoft Games for Windows Live builds, including 3.5.0092.0 and 3.5.0095.0. This is an independent fan project, unaffiliated with the original game's owners.
 
+If you enjoy this mod, you can **[support its development on Boosty](https://boosty.to/andreystashev)**.
+
 ## What the mod adds
 
 - First-person stereo views and head tracking, including physical head movement for looking around cover.
